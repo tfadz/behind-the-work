@@ -1,6 +1,6 @@
 <?php
 /**
- * Pensacola Theme Customizer
+ * behind the work Theme Customizer
  *
  * @package Behind_The_Work
  */
