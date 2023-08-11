@@ -17,7 +17,6 @@
   			}, 200);
 
   			$('.nav-tab').each(function(event) {
-  				// $(this).find(".nav-tab-highlight").clone().appendTo(".nav-tab-wrapper");
   				var $wrap = $(this).find('.nav-tab-wrapper');
   				var $high = $(this).find('.nav-tab-highlight');
   				$(this).find($high).appendTo($wrap);
@@ -322,9 +321,6 @@
 
   			});
 
-  			// $('li.menu-item-has-children').click(function (e) {
-  			//   $(this).find('.sub-menu').toggle();
-  			// });
   		},
 
   		teamCards = function() {
